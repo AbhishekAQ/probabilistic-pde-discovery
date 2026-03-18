@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Data (large binary files - see docs/data_guide.md)
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.npy
+*.gif
+synthetic_data/
+Real-Images/
+ks-project/data/
+
+# Generated outputs
+*.png
+*.jpg
+*.pdf
+*.json
+
+# Exceptions for tracked outputs
+!report/figures/*.png
+!ks-project/figs/results/*.png
+!ks-project/results/*.csv
+
+# LaTeX artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Submission artifacts
+*.zip
+PDE_Discovery_Probabilistic_Submission/
+probabilistic_framework/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
