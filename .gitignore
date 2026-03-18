@@ -22,6 +22,7 @@ ENV/
 synthetic_data/
 Real-Images/
 ks-project/data/
+ks-project/Real-Images/
 
 # Generated outputs
 *.png

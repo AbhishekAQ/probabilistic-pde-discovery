@@ -1,0 +1,48 @@
+# MLDM Project Requirements
+# PDE Discovery from Unregistered Images
+# Install: pip install -r requirements.txt
+
+# Core Scientific Computing
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# PDE Solving (JAX for fast KS solver)
+jax>=0.4.0
+jaxlib>=0.4.0
+
+# Optimal Transport (MAIN NEW DEPENDENCY)
+POT>=0.9.0
+
+# Deep Learning (for Domain Adaptation)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing (for real TIFF images)
+Pillow>=10.0.0
+tifffile>=2023.0.0
+scikit-image>=0.21.0
+opencv-python>=4.8.0
+
+# SINDy (for reference/comparison)
+pysindy>=1.7.0
+
+# Visualization
+seaborn>=0.12.0
+plotly>=5.14.0
+ipywidgets>=8.0.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.22.0
+
+# Data handling
+h5py>=3.8.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.65.0
